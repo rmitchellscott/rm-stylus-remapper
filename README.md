@@ -144,6 +144,10 @@ stylus-remapper --offset-x 100 --offset-y -50
 
 Designed to run as a [xovi](https://github.com/asivery/xovi) pre-start script before xochitl launches.
 
+## Support
+
+For bug reports, feature requests, and questions, go to [support.scottlabs.io/p/stylus-remapper](https://support.scottlabs.io/p/stylus-remapper).
+
 ## License
 Copyright (C) 2026 Mitchell Scott
 
